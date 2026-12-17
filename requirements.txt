@@ -1,0 +1,6 @@
+httpx
+python-telegram-bot
+fastapi
+uvicorn
+psycopg[binary]
+pwdlib[argon2]
